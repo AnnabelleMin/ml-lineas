@@ -256,6 +256,10 @@ python -m lineas.scripts.pipeline \
 
 ---
 
+## iOS Photos-Style Demo (local inference UX)
+
+For a lightweight SwiftUI demo that mimics the Photos-style UI (image picker, intensity slider, and style selection chips that auto-generate results), see `ios_demo/README.md`. The demo runs locally on-device and uses Core Image as a placeholder for a future Core ML export of LinEAS so that images never leave the device.
+
 ## Cite
 ```bibtex
 @article{rodriguez2025end-to-end,
